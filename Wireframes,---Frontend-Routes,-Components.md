@@ -24,10 +24,10 @@
 * Company Profile Form
 * Product Form
 * Company Profile
-*    Product Summary
+     * Product Summary
 * Product Page
 * Consumer Home Page
-*    Product Summary (same as above)
+     * Product Summary (same as above)
 * Nav Bar
 
 
