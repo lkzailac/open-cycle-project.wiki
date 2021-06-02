@@ -4,8 +4,13 @@
 
 ### Company's Transparency Score (0-10, 10 being the highest and best)
 *the higher the score, the more accountability the company is willing to take*
-= percentage of products with completed LCA's x10 
+= percentage of products with completed LCA's *10 
 
 ### Product's Carbon Footprint in kg
 *for one "unit"*
-= SUM((component_material x consumption) + manufacturing_process + factory_electricity + (factory_location - warehouse_location) + recycled(every level) + product_use + end_of_life 
+= SUM(Materials, Manufacturing, Transportation, Product Use, End of Life)
+
+Materials = component material * consumption - percent recycled
+Manufacturing = manufacturing process energy * country grid
+
+(component_material x consumption) + manufacturing_process + factory_electricity + transportation(distance x transport_mode) + product_use + end_of_life 
