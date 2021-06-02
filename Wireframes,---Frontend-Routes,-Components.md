@@ -17,17 +17,17 @@
 ### Components
 
 ***
-Welcome Page
-Footer
-Signup Form
-Login Form
-Company Profile Form
-Product Form
-Company Profile
-   Product Summary
-Product Page
-Consumer Home Page
-   Product Summary (same as above)
-Nav Bar
+* Welcome Page
+* Footer
+* Signup Form
+* Login Form
+* Company Profile Form
+* Product Form
+* Company Profile
+*    Product Summary
+* Product Page
+* Consumer Home Page
+*    Product Summary (same as above)
+* Nav Bar
 
 
