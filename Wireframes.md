@@ -1,0 +1,7 @@
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677419/openCycleProject/wf-1_wdpfk7.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677419/openCycleProject/wf-2_pjhujz.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677420/openCycleProject/wf-4_arhiov.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677420/openCycleProject/wf-3_iralfv.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677418/openCycleProject/wf-5_vaf3ut.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677416/openCycleProject/wf-6_sjrysq.svg)
+![](https://res.cloudinary.com/dbu0tmeuc/image/upload/v1623677416/openCycleProject/wf-7_qsxsgw.svg)
