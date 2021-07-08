@@ -19,7 +19,7 @@
 * Company Login Form
 * Company Profile
      * Create Product Form
-          *Edit Product Forms
+          * Edit Product Forms
 * Consumer Home Page
 * Nav Bar
 
