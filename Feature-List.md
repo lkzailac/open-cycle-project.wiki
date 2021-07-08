@@ -16,16 +16,8 @@
 * Consumer can't use certain features without logging in (follows).
 * Logged in consumers are directed to consumer home page 
 * Logged out consumers are directed to welcome page
-### 6. Consumer Follows
+### 6. Bonus: Consumer Follows
 * Logged in consumer can follow/unfollow companies and/or products
 * Followed companies will show in a tab on the consumer welcome page; a feed will update when a company makes changes to a product
-### 7. Production README
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that with code snippets
-* Discussion of challenges and solutions
-### 8. Bonus Feature
+### 8. Bonus: Resources
 * Logged in consumer will have access to a educational/engagement tab where they can learn about ways to consume more responsibly 
