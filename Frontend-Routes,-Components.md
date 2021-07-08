@@ -13,15 +13,14 @@
 ***
 * Welcome Page
 * Footer
-* Signup Form
-* Login Form
-* Company Profile Form
-* Product Form
+* Consumer Signup Form
+* Consumer Login Form
+* Company Signup Form
+* Company Login Form
 * Company Profile
-     * Product Summary
-* Product Page
+     * Create Product Form
+          *Edit Product Forms
 * Consumer Home Page
-     * Product Summary (same as above)
 * Nav Bar
 
 
