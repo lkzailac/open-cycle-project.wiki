@@ -1,9 +1,3 @@
-### Wireframes
-
-***
-
-***Coming Soon***
-
 ### Frontend Routes
 
 ***
